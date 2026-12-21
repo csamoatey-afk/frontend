@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delay Reports | RouteWise Commute</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                RouteWise<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="routes.html">Routes & Fares</a></li>
+                <li><a href="delays.html" class="active">Delay Reports</a></li>
+                <li><a href="safety.html">Safety Guide</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Page Banner -->
+        <section class="page-banner">
+
+            <span>COMMUNITY UPDATES</span>
+
+            <h1>Live Delay Reports</h1>
+
+            <p>
+                Stay informed about traffic, queues and
+                transportation delays across Accra.
+            </p>
+
+        </section>
+
+
+        <!-- Report Statistics -->
+        <section class="delay-stats">
+
+            <div class="stat-card">
+                <h3 id="totalReports">0</h3>
+                <p>Total Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="heavyReports">0</h3>
+                <p>Heavy Delays</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="moderateReports">0</h3>
+                <p>Moderate Delays</p>
+            </div>
+
+        </section>
+
+
+        <!-- Report Delay Form -->
+        <section class="delay-form-section">
+
+            <h2>Report a Delay</h2>
+
+            <p>
+                Help fellow commuters by sharing current
+                transportation conditions.
+            </p>
+
+            <form id="delayForm">
+
+                <div class="delay-form-grid">
+
+                    <div>
+                        <label for="delayOrigin">Origin</label>
+
+                        <input type="text" id="delayOrigin"
+                            placeholder="e.g. Circle" required>
+                    </div>
+
+                    <div>
+                        <label for="delayDestination">Destination</label>
+
+                        <input type="text" id="delayDestination"
+                            placeholder="e.g. Legon" required>
+                    </div>
+
+                    <div>
+                        <label for="delayMode">Transport Mode</label>
+
+                        <select id="delayMode" required>
+
+                            <option value="">Select Mode</option>
+                            <option value="Tro-Tro">Tro-Tro</option>
+                            <option value="Shared Taxi">Shared Taxi</option>
+                            <option value="Bus">Bus</option>
+
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="delaySeverity">Delay Severity</label>
+
+                        <select id="delaySeverity" required>
+
+                            <option value="">Select Severity</option>
+                            <option value="Heavy">Heavy</option>
+                            <option value="Moderate">Moderate</option>
+                            <option value="Light">Light</option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="delay-description">
+
+                    <label for="delayDescription">
+                        Describe the situation
+                    </label>
+
+                    <textarea id="delayDescription"
+                        placeholder="Describe the traffic or queue situation..."
+                        required></textarea>
+
+                </div>
+
+                <button type="submit" class="search-btn">
+                    Submit Delay Report
+                </button>
+
+                <p id="delayMessage"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Recent Reports -->
+        <section class="recent-reports">
+
+            <div class="section-heading">
+
+                <span>COMMUNITY INFORMATION</span>
+
+                <h2>Recent Delay Updates</h2>
+
+                <p>See what other commuters are reporting.</p>
+
+            </div>
+
+
+            <div class="report-filters">
+
+                <input type="text" id="delaySearch"
+                    placeholder="Search by location...">
+
+                <select id="severityFilter">
+
+                    <option value="">All Delays</option>
+                    <option value="Heavy">Heavy</option>
+                    <option value="Moderate">Moderate</option>
+                    <option value="Light">Light</option>
+
+                </select>
+
+            </div>
+
+
+            <div id="delayContainer" class="delay-grid">
+
+                <!-- Reports generated by JavaScript -->
+
+            </div>
+
+            <p id="noDelayReports" hidden>
+                No delay reports found.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>RouteWise<span>.</span></h2>
+
+            <p>Helping Ghana move smarter, one journey at a time.</p>
+
+            <p class="copyright">
+                © 2026 RouteWise Commute. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

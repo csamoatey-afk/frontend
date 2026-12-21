@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Routes & Fares | RouteWise Commute</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                RouteWise<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="routes.html" class="active">Routes & Fares</a></li>
+                <li><a href="delays.html">Delay Reports</a></li>
+                <li><a href="safety.html">Safety Guide</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="page-banner">
+
+            <span>EXPLORE TRANSPORTATION</span>
+
+            <h1>Routes & Fares</h1>
+
+            <p>
+                Find convenient transportation routes,
+                compare fares and plan your journey across Ghana.
+            </p>
+
+        </section>
+
+
+        <!-- Search and Filters -->
+        <section class="route-search-container">
+
+            <h2>Find Your Route</h2>
+
+            <p>Search for available transportation routes.</p>
+
+            <div class="route-filters">
+
+                <div class="filter-group">
+                    <label for="searchOrigin">From</label>
+
+                    <input type="text"
+                        id="searchOrigin"
+                        placeholder="Starting location">
+                </div>
+
+
+                <div class="filter-group">
+                    <label for="searchDestination">To</label>
+
+                    <input type="text"
+                        id="searchDestination"
+                        placeholder="Destination">
+                </div>
+
+
+                <div class="filter-group">
+                    <label for="transportMode">Transport Mode</label>
+
+                    <select id="transportMode">
+
+                        <option value="">All Modes</option>
+
+                        <option value="Tro-Tro">Tro-Tro</option>
+
+                        <option value="Shared Taxi">Shared Taxi</option>
+
+                        <option value="Bus">Bus</option>
+
+                    </select>
+                </div>
+
+
+                <div class="filter-group">
+                    <label for="maxFare">Maximum Fare (GH₵)</label>
+
+                    <input type="number"
+                        id="maxFare"
+                        placeholder="e.g. 20"
+                        min="0">
+                </div>
+
+            </div>
+
+            <div class="filter-actions">
+
+                <button id="searchRoutes" class="search-btn">
+                    Search Routes
+                </button>
+
+                <button id="resetFilters" class="reset-btn">
+                    Clear Filters
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Route Listings -->
+        <section class="routes-listing">
+
+            <div class="listing-heading">
+
+                <div>
+                    <span>AVAILABLE TRANSPORT</span>
+                    <h2>Available Routes</h2>
+                </div>
+
+                <button id="showAddRoute" class="register-btn">
+                    + Add a Route
+                </button>
+
+            </div>
+
+
+            <p id="routeCount" class="route-count"></p>
+
+            <div id="routeContainer" class="route-grid">
+
+                <!-- Routes generated using JavaScript -->
+
+            </div>
+
+            <p id="noRoutes" class="no-routes" hidden>
+                No routes found. Try changing your search filters.
+            </p>
+
+        </section>
+
+
+        <!-- Add Route Form -->
+        <section class="add-route-section" id="addRouteSection">
+
+            <h2>Contribute a Route</h2>
+
+            <p>
+                Help other commuters by sharing useful
+                transportation information.
+            </p>
+
+            <form id="addRouteForm">
+
+                <div class="route-form-grid">
+
+                    <div>
+                        <label for="newOrigin">Origin</label>
+
+                        <input type="text" id="newOrigin"
+                            placeholder="e.g. Circle" required>
+                    </div>
+
+                    <div>
+                        <label for="newDestination">Destination</label>
+
+                        <input type="text" id="newDestination"
+                            placeholder="e.g. Legon" required>
+                    </div>
+
+                    <div>
+                        <label for="newMode">Transport Mode</label>
+
+                        <select id="newMode" required>
+
+                            <option value="">Select Mode</option>
+                            <option value="Tro-Tro">Tro-Tro</option>
+                            <option value="Shared Taxi">Shared Taxi</option>
+                            <option value="Bus">Bus</option>
+
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="newFare">Estimated Fare (GH₵)</label>
+
+                        <input type="number" id="newFare"
+                            min="0.01" step="0.01" required>
+                    </div>
+
+                    <div>
+                        <label for="newTime">Travel Time (minutes)</label>
+
+                        <input type="number" id="newTime"
+                            min="1" required>
+                    </div>
+
+                    <div>
+                        <label for="newCongestion">Peak-Hour Information</label>
+
+                        <input type="text" id="newCongestion"
+                            placeholder="e.g. Heavy traffic" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="search-btn">
+                    Submit Route
+                </button>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>RouteWise<span>.</span></h2>
+
+            <p>Helping Ghana move smarter, one journey at a time.</p>
+
+            <p class="copyright">
+                © 2026 RouteWise Commute. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

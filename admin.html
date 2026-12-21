@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | RouteWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            RouteWise<span>.</span>
+        </a>
+
+        <span>Administrator Panel</span>
+
+        <button id="adminLogout" class="reset-btn">
+            Logout
+        </button>
+
+    </nav>
+</header>
+
+
+<main class="admin-container">
+
+    <section class="admin-welcome">
+
+        <span>ADMINISTRATION</span>
+
+        <h1>Admin Dashboard</h1>
+
+        <p>Manage routes, verify reports and monitor platform activity.</p>
+
+    </section>
+
+
+    <!-- ANALYTICS -->
+
+    <section class="admin-stats">
+
+        <div class="admin-stat-card">
+            <h2 id="adminTotalRoutes">0</h2>
+            <p>Total Routes</p>
+        </div>
+
+        <div class="admin-stat-card">
+            <h2 id="adminTotalDelays">0</h2>
+            <p>Delay Reports Logged</p>
+        </div>
+
+        <div class="admin-stat-card">
+            <h2 id="adminTotalUsers">0</h2>
+            <p>Registered Commuters</p>
+        </div>
+
+    </section>
+
+
+    <!-- ROUTE MANAGEMENT -->
+
+    <section class="admin-section">
+
+        <h2>Route & Fare Management</h2>
+
+        <p>Review and manage submitted transport routes.</p>
+
+        <div id="adminRoutes"></div>
+
+    </section>
+
+
+    <!-- DELAY REPORT MANAGEMENT -->
+
+    <section class="admin-section">
+
+        <h2>Delay Report Management</h2>
+
+        <p>Review and flag inaccurate commuter reports.</p>
+
+        <div id="adminDelays"></div>
+
+    </section>
+
+
+    <!-- SAFETY GUIDE MANAGEMENT -->
+
+    <section class="admin-section">
+
+        <h2>Safety Guide Management</h2>
+
+        <form id="adminGuideForm">
+
+            <label for="guideTitle">Guide Title</label>
+
+            <input type="text" id="guideTitle" required>
+
+            <label for="guideCategory">Category</label>
+
+            <select id="guideCategory" required>
+
+                <option value="Boarding Safety">Boarding Safety</option>
+
+                <option value="Personal Security">Personal Security</option>
+
+                <option value="Fare & Payment">Fare & Payment</option>
+
+                <option value="First-Time Riders">First-Time Riders</option>
+
+            </select>
+
+            <label for="guideDescription">Description</label>
+
+            <textarea id="guideDescription" required></textarea>
+
+            <button type="submit" class="search-btn">
+                Add Safety Guide
+            </button>
+
+        </form>
+
+        <div id="adminGuides"></div>
+
+    </section>
+
+</main>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

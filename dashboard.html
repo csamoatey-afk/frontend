@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | RouteWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">RouteWise<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="routes.html">Routes & Fares</a></li>
+            <li><a href="delays.html">Delay Reports</a></li>
+            <li><a href="safety.html">Safety Guide</a></li>
+        </ul>
+
+        <button id="logoutButton" class="reset-btn">
+            Logout
+        </button>
+
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+
+        <h1>Welcome, <span id="dashboardName">Commuter</span>!</h1>
+
+        <p>Manage your commuting information from one place.</p>
+
+    </section>
+
+
+    <section class="profile-summary">
+
+        <h2>Your Profile</h2>
+
+        <p><strong>Email:</strong> <span id="dashboardEmail"></span></p>
+
+        <p><strong>Home Area:</strong> <span id="dashboardHome"></span></p>
+
+        <p><strong>Work / Campus:</strong> <span id="dashboardWork"></span></p>
+
+        <a href="profile.html" class="register-btn">
+            Edit Profile
+        </a>
+
+    </section>
+
+
+    <section class="saved-routes-section">
+
+        <div class="listing-heading">
+
+            <h2>Your Favourite Routes</h2>
+
+            <a href="routes.html" class="register-btn">
+                Explore Routes
+            </a>
+
+        </div>
+
+        <div id="savedRoutesContainer" class="route-grid"></div>
+
+        <p id="noSavedRoutes">
+            You haven't saved any routes yet.
+        </p>
+
+    </section>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

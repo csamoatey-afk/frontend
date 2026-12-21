@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RouteWise Commute helps commuters find public transport routes, fares and travel information in Ghana.">
+    <title>RouteWise Commute | Smarter Ways to Move</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">RouteWise<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="routes.html">Routes & Fares</a></li>
+                <li><a href="delays.html">Delay Reports</a></li>
+                <li><a href="safety.html">Safety Guide</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Get Started!</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tagline">YOUR JOURNEY, MADE EASY</span>
+
+                <h1>Navigate Ghana<br>with <span>Confidence.</span></h1>
+
+                <p>
+                    Discover transport routes, compare fares, check travel times
+                    and stay informed about delays across your city.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="routes.html" class="primary-btn">Explore Routes →</a>
+                    <a href="register.html" class="secondary-btn">Join Our Community</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Route Search -->
+        <section class="search-section">
+            <div class="search-heading">
+                <h2>Where are you heading?</h2>
+                <p>Find convenient public transportation routes.</p>
+            </div>
+
+            <form id="routeSearchForm" class="search-form">
+                <div class="input-group">
+                    <label for="origin">From</label>
+                    <input type="text" id="origin" placeholder="e.g. Circle">
+                </div>
+
+                <div class="input-group">
+                    <label for="destination">To</label>
+                    <input type="text" id="destination" placeholder="e.g. Legon">
+                </div>
+
+                <button type="submit" class="search-btn">Search Routes</button>
+            </form>
+        </section>
+
+        <!-- Transport Options -->
+        <section class="transport-section">
+            <div class="section-heading">
+                <span>TRANSPORT OPTIONS</span>
+                <h2>Choose how you travel</h2>
+                <p>Explore the different transportation options available.</p>
+            </div>
+
+            <div class="transport-grid">
+                <div class="transport-card">
+                    <div class="transport-icon">🚐</div>
+                    <h3>Tro-Tro</h3>
+                    <p>Explore shared minibus routes and estimated fares.</p>
+                </div>
+
+                <div class="transport-card">
+                    <div class="transport-icon">🚕</div>
+                    <h3>Shared Taxi</h3>
+                    <p>Find shared taxi routes and travel information.</p>
+                </div>
+
+                <div class="transport-card">
+                    <div class="transport-icon">🚌</div>
+                    <h3>Bus</h3>
+                    <p>Discover bus routes and estimated journey times.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Routes -->
+        <section class="popular-section">
+            <div class="section-heading">
+                <span>DISCOVER ROUTES</span>
+                <h2>Popular Routes in Accra</h2>
+                <p>Some commonly travelled routes around the city.</p>
+            </div>
+
+            <div class="route-grid">
+                <div class="route-card">
+                    <h3>Circle → Legon</h3>
+                    <p>Transport: Tro-Tro</p>
+                    <p>Estimated fare: Check current fares</p>
+                    <a href="routes.html">Explore Route →</a>
+                </div>
+
+                <div class="route-card">
+                    <h3>Kaneshie → Osu</h3>
+                    <p>Transport: Shared Taxi</p>
+                    <p>Estimated fare: Check current fares</p>
+                    <a href="routes.html">Explore Route →</a>
+                </div>
+
+                <div class="route-card">
+                    <h3>Madina → Accra Central</h3>
+                    <p>Transport: Bus / Tro-Tro</p>
+                    <p>Estimated fare: Check current fares</p>
+                    <a href="routes.html">Explore Route →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <h2>Make every journey smarter.</h2>
+            <p>Join commuters sharing useful transportation information.</p>
+            <a href="register.html" class="primary-btn">Get Started</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>RouteWise<span>.</span></h2>
+            <p>Helping Ghana move smarter, one journey at a time.</p>
+            <p class="copyright">© 2026 RouteWise Commute. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

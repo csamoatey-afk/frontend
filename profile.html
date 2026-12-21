@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Profile | RouteWise</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">RouteWise<span>.</span></a>
+
+        <a href="dashboard.html" class="login-btn">
+            Dashboard
+        </a>
+
+    </nav>
+</header>
+
+<main class="auth-container">
+
+    <div class="auth-card">
+
+        <h1>Edit Your Profile</h1>
+
+        <p>Keep your commuting information up to date.</p>
+
+        <form id="profileForm">
+
+            <label for="profileName">Full Name</label>
+
+            <input type="text" id="profileName" required>
+
+            <label for="profileEmail">Email Address</label>
+
+            <input type="email" id="profileEmail" disabled>
+
+            <label for="profileHome">Home Area</label>
+
+            <input type="text" id="profileHome" required>
+
+            <label for="profileWork">Work / Campus Area</label>
+
+            <input type="text" id="profileWork" required>
+
+            <button type="submit" class="search-btn">
+                Save Changes
+            </button>
+
+            <p id="profileMessage"></p>
+
+        </form>
+
+    </div>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
